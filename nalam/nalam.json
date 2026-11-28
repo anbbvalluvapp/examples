@@ -1,0 +1,13 @@
+{
+    "mnemonic": "nalam",
+    "name": "Nalam - Wellbeing - Hospitals Ltd.",
+    "brand_name": "Nalam Hospitals",
+    "modules": [
+        {
+            "name": "hcprovider"
+        },
+        {
+            "name": "agent"
+        }
+    ]
+}

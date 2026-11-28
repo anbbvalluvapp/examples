@@ -1,0 +1,13 @@
+{
+    "mnemonic": "selvam",
+    "name": "Selvam - Prosperity - Bank Ltd.",
+    "brand_name": "Selvam Bank",
+    "modules": [
+        {
+            "name": "finrbank"
+        },
+        {
+            "name": "agent"
+        }
+    ]
+}

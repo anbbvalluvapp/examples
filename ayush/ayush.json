@@ -1,0 +1,13 @@
+{
+    "mnemonic": "ayush",
+    "name": "Ayurarogyaishwaryadam P Ltd",
+    "brand_name": "Ayush Care",
+    "modules": [
+        {
+            "name": "hcpayer"
+        },
+        {
+            "name": "agent"
+        }
+    ]
+}

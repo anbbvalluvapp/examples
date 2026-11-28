@@ -1,0 +1,104 @@
+/* ==========================================================================
+   Tenant Theme Override: Nalam (Nalam - Wellbeing - Hospitals Ltd.)
+   Repository/Project: ./nalam/theme.css
+   Domain: Tertiary Clinical & Hospital Care Enterprise
+   Brand Essence: Healing Coral-Ruby, Clinical Rose & Warm Alabaster
+   ========================================================================== */
+
+/* Baseline Brand Tokens & Font Scheme */
+[data-tenant="nalam"] {
+    --font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+
+    /* Primary Clinical Rose-Crimson Brand Accents */
+    --accent: #e11d48;
+    --accent-hover: #be123c;
+    --accent-subtle: #fff1f2;
+    --accent-border: #fecdd3;
+
+    /* Tenant Badging */
+    --tenant-badge-bg: rgba(225, 29, 72, 0.12);
+    --tenant-badge-border: rgba(225, 29, 72, 0.28);
+    --tenant-badge-text: #be123c;
+
+    /* Chat & Tool Accents */
+    --chat-user-bg: #e11d48;
+    --chat-tool-border: #e11d48;
+    --jeeboombaa-remote-accent: #e11d48;
+    --jeeboombaa-remote-bg: #fff1f2;
+    --jeeboombaa-remote-border: #fecdd3;
+}
+
+/* --------------------------------------------------------------------------
+   Stop 0: Daylight (Sterile Clinical Alabaster with Rose Tinting)
+   -------------------------------------------------------------------------- */
+[data-tenant="nalam"][data-theme="light"] {
+    --accent: #e11d48;
+    --accent-hover: #be123c;
+    --accent-subtle: #fff1f2;
+    --accent-border: #fecdd3;
+    --tenant-badge-bg: #fff1f2;
+    --tenant-badge-text: #be123c;
+    --tenant-badge-border: #fda4af;
+    --chat-user-bg: #e11d48;
+    --chat-tool-border: #e11d48;
+}
+
+/* --------------------------------------------------------------------------
+   Stop 1: Paper (Warm Clinical Chart Linen & Deep Garnet)
+   -------------------------------------------------------------------------- */
+[data-tenant="nalam"][data-theme="warm"] {
+    --accent: #be123c;              /* Deep clinical garnet */
+    --accent-hover: #9f1239;
+    --accent-subtle: rgba(190, 18, 60, 0.1);
+    --accent-border: rgba(190, 18, 60, 0.25);
+    --tenant-badge-bg: rgba(190, 18, 60, 0.12);
+    --tenant-badge-text: #881337;
+    --tenant-badge-border: rgba(190, 18, 60, 0.3);
+    --chat-user-bg: #be123c;
+    --chat-tool-border: #be123c;
+}
+
+/* --------------------------------------------------------------------------
+   Stop 2: Dim (Diagnostic Console Dusk & Luminous Coral Glow)
+   -------------------------------------------------------------------------- */
+[data-tenant="nalam"][data-theme="dim"] {
+    --accent: #f43f5e;              /* Glowing coral-ruby */
+    --accent-hover: #fb7185;
+    --accent-subtle: rgba(244, 63, 94, 0.16);
+    --accent-border: rgba(244, 63, 94, 0.35);
+    --tenant-badge-bg: rgba(244, 63, 94, 0.16);
+    --tenant-badge-text: #fda4af;
+    --tenant-badge-border: rgba(244, 63, 94, 0.35);
+    --chat-user-bg: #e11d48;
+    --chat-tool-border: #f43f5e;
+}
+
+/* --------------------------------------------------------------------------
+   Stop 3: Dark (Night Ward Telemetry & Soft Rose Quartz)
+   -------------------------------------------------------------------------- */
+[data-tenant="nalam"][data-theme="dark"] {
+    --accent: #fb7185;              /* Luminous rose quartz */
+    --accent-hover: #fda4af;
+    --accent-subtle: rgba(251, 113, 133, 0.15);
+    --accent-border: rgba(251, 113, 133, 0.3);
+    --tenant-badge-bg: rgba(251, 113, 133, 0.15);
+    --tenant-badge-text: #fecdd3;
+    --tenant-badge-border: rgba(251, 113, 133, 0.3);
+    --chat-user-bg: #be123c;
+    --chat-tool-border: #fb7185;
+}
+
+/* --------------------------------------------------------------------------
+   Stop 4: Midnight (High-Contrast Vital Rose on OLED Pitch Black)
+   -------------------------------------------------------------------------- */
+[data-tenant="nalam"][data-theme="midnight"] {
+    --accent: #fda4af;              /* High-contrast vital rose (AAA on #000) */
+    --accent-hover: #fecdd3;
+    --accent-subtle: rgba(253, 164, 175, 0.16);
+    --accent-border: rgba(253, 164, 175, 0.35);
+    --tenant-badge-bg: rgba(253, 164, 175, 0.16);
+    --tenant-badge-text: #ffe4e6;
+    --tenant-badge-border: rgba(253, 164, 175, 0.35);
+    --chat-user-bg: #9f1239;
+    --chat-tool-border: #fda4af;
+}

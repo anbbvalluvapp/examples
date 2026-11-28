@@ -1,0 +1,104 @@
+/* ==========================================================================
+   Tenant Theme Override: Selvam (Selvam - Prosperity - Bank Ltd.)
+   Repository/Project: ./selvam/theme.css
+   Domain: Financial Retail & Commercial Banking Enterprise
+   Brand Essence: Sovereign Sapphire, Royal Indigo & Bullion Slate
+   ========================================================================== */
+
+/* Baseline Brand Tokens & Font Scheme */
+[data-tenant="selvam"] {
+    --font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+
+    /* Primary Sovereign Sapphire & Royal Indigo Brand Accents */
+    --accent: #4f46e5;
+    --accent-hover: #4338ca;
+    --accent-subtle: #eef2ff;
+    --accent-border: #c7d2fe;
+
+    /* Tenant Badging */
+    --tenant-badge-bg: rgba(79, 70, 229, 0.12);
+    --tenant-badge-border: rgba(79, 70, 229, 0.28);
+    --tenant-badge-text: #4338ca;
+
+    /* Chat & Tool Accents */
+    --chat-user-bg: #4f46e5;
+    --chat-tool-border: #4f46e5;
+    --jeeboombaa-remote-accent: #4f46e5;
+    --jeeboombaa-remote-bg: #eef2ff;
+    --jeeboombaa-remote-border: #c7d2fe;
+}
+
+/* --------------------------------------------------------------------------
+   Stop 0: Daylight (Crisp Banking Ledger with Sapphire Tinting)
+   -------------------------------------------------------------------------- */
+[data-tenant="selvam"][data-theme="light"] {
+    --accent: #4f46e5;
+    --accent-hover: #4338ca;
+    --accent-subtle: #eef2ff;
+    --accent-border: #c7d2fe;
+    --tenant-badge-bg: #eef2ff;
+    --tenant-badge-text: #4338ca;
+    --tenant-badge-border: #a5b4fc;
+    --chat-user-bg: #4f46e5;
+    --chat-tool-border: #4f46e5;
+}
+
+/* --------------------------------------------------------------------------
+   Stop 1: Paper (Treasury Bond Parchment & Deep Royal Indigo)
+   -------------------------------------------------------------------------- */
+[data-tenant="selvam"][data-theme="warm"] {
+    --accent: #4338ca;              /* Deep royal treasury indigo */
+    --accent-hover: #3730a3;
+    --accent-subtle: rgba(67, 56, 202, 0.1);
+    --accent-border: rgba(67, 56, 202, 0.25);
+    --tenant-badge-bg: rgba(67, 56, 202, 0.12);
+    --tenant-badge-text: #312e81;
+    --tenant-badge-border: rgba(67, 56, 202, 0.3);
+    --chat-user-bg: #4338ca;
+    --chat-tool-border: #4338ca;
+}
+
+/* --------------------------------------------------------------------------
+   Stop 2: Dim (Vault Slate Dusk & Luminous Periwinkle Glow)
+   -------------------------------------------------------------------------- */
+[data-tenant="selvam"][data-theme="dim"] {
+    --accent: #6366f1;              /* Glowing sapphire indigo */
+    --accent-hover: #818cf8;
+    --accent-subtle: rgba(99, 102, 241, 0.16);
+    --accent-border: rgba(99, 102, 241, 0.35);
+    --tenant-badge-bg: rgba(99, 102, 241, 0.16);
+    --tenant-badge-text: #a5b4fc;
+    --tenant-badge-border: rgba(99, 102, 241, 0.35);
+    --chat-user-bg: #4f46e5;
+    --chat-tool-border: #6366f1;
+}
+
+/* --------------------------------------------------------------------------
+   Stop 3: Dark (Sovereign Night Vault & Starlight Indigo)
+   -------------------------------------------------------------------------- */
+[data-tenant="selvam"][data-theme="dark"] {
+    --accent: #818cf8;              /* Luminous starlight indigo */
+    --accent-hover: #a5b4fc;
+    --accent-subtle: rgba(129, 140, 248, 0.15);
+    --accent-border: rgba(129, 140, 248, 0.3);
+    --tenant-badge-bg: rgba(129, 140, 248, 0.15);
+    --tenant-badge-text: #c7d2fe;
+    --tenant-badge-border: rgba(129, 140, 248, 0.3);
+    --chat-user-bg: #4338ca;
+    --chat-tool-border: #818cf8;
+}
+
+/* --------------------------------------------------------------------------
+   Stop 4: Midnight (Electric Cobalt Sapphire on OLED Pitch Black)
+   -------------------------------------------------------------------------- */
+[data-tenant="selvam"][data-theme="midnight"] {
+    --accent: #a5b4fc;              /* High-contrast electric periwinkle (AAA on #000) */
+    --accent-hover: #c7d2fe;
+    --accent-subtle: rgba(165, 180, 252, 0.16);
+    --accent-border: rgba(165, 180, 252, 0.35);
+    --tenant-badge-bg: rgba(165, 180, 252, 0.16);
+    --tenant-badge-text: #e0e7ff;
+    --tenant-badge-border: rgba(165, 180, 252, 0.35);
+    --chat-user-bg: #3730a3;
+    --chat-tool-border: #a5b4fc;
+}

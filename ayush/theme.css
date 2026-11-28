@@ -1,0 +1,104 @@
+/* ==========================================================================
+   Tenant Theme Override: Ayush (Ayurarogyaishwaryadam P Ltd)
+   Repository/Project: ./ayush/theme.css
+   Domain: Ayurvedic Healthcare & Wellness Enterprise
+   Brand Essence: Botanical Emerald, Herbal Jade & Warm Sand
+   ========================================================================== */
+
+/* Baseline Brand Tokens & Font Scheme */
+[data-tenant="ayush"] {
+    --font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    
+    /* Primary Botanical Emerald Brand Accents */
+    --accent: #059669;
+    --accent-hover: #047857;
+    --accent-subtle: #ecfdf5;
+    --accent-border: #a7f3d0;
+
+    /* Tenant Badging */
+    --tenant-badge-bg: rgba(5, 150, 105, 0.12);
+    --tenant-badge-border: rgba(5, 150, 105, 0.28);
+    --tenant-badge-text: #047857;
+
+    /* Chat & Tool Accents */
+    --chat-user-bg: #059669;
+    --chat-tool-border: #059669;
+    --jeeboombaa-remote-accent: #059669;
+    --jeeboombaa-remote-bg: #ecfdf5;
+    --jeeboombaa-remote-border: #a7f3d0;
+}
+
+/* --------------------------------------------------------------------------
+   Stop 0: Daylight (Clean High-Key Enterprise with Mint Tinting)
+   -------------------------------------------------------------------------- */
+[data-tenant="ayush"][data-theme="light"] {
+    --accent: #059669;
+    --accent-hover: #047857;
+    --accent-subtle: #ecfdf5;
+    --accent-border: #a7f3d0;
+    --tenant-badge-bg: #ecfdf5;
+    --tenant-badge-text: #047857;
+    --tenant-badge-border: #6ee7b7;
+    --chat-user-bg: #059669;
+    --chat-tool-border: #059669;
+}
+
+/* --------------------------------------------------------------------------
+   Stop 1: Paper (Ayurvedic Warm Herbal Linen & Sage)
+   -------------------------------------------------------------------------- */
+[data-tenant="ayush"][data-theme="warm"] {
+    --accent: #047857;              /* Deep forest sage */
+    --accent-hover: #064e3b;
+    --accent-subtle: rgba(4, 120, 87, 0.1);
+    --accent-border: rgba(4, 120, 87, 0.25);
+    --tenant-badge-bg: rgba(4, 120, 87, 0.12);
+    --tenant-badge-text: #064e3b;
+    --tenant-badge-border: rgba(4, 120, 87, 0.3);
+    --chat-user-bg: #047857;
+    --chat-tool-border: #047857;
+}
+
+/* --------------------------------------------------------------------------
+   Stop 2: Dim (Twilight Cypress Charcoal & Jade Glow)
+   -------------------------------------------------------------------------- */
+[data-tenant="ayush"][data-theme="dim"] {
+    --accent: #10b981;              /* Glowing jade emerald */
+    --accent-hover: #34d399;
+    --accent-subtle: rgba(16, 185, 129, 0.16);
+    --accent-border: rgba(16, 185, 129, 0.35);
+    --tenant-badge-bg: rgba(16, 185, 129, 0.16);
+    --tenant-badge-text: #6ee7b7;
+    --tenant-badge-border: rgba(16, 185, 129, 0.35);
+    --chat-user-bg: #059669;
+    --chat-tool-border: #10b981;
+}
+
+/* --------------------------------------------------------------------------
+   Stop 3: Dark (Rainforest Deep Space Midnight)
+   -------------------------------------------------------------------------- */
+[data-tenant="ayush"][data-theme="dark"] {
+    --accent: #34d399;              /* Luminous mint emerald */
+    --accent-hover: #6ee7b7;
+    --accent-subtle: rgba(52, 211, 153, 0.15);
+    --accent-border: rgba(52, 211, 153, 0.3);
+    --tenant-badge-bg: rgba(52, 211, 153, 0.15);
+    --tenant-badge-text: #a7f3d0;
+    --tenant-badge-border: rgba(52, 211, 153, 0.3);
+    --chat-user-bg: #047857;
+    --chat-tool-border: #34d399;
+}
+
+/* --------------------------------------------------------------------------
+   Stop 4: Midnight (Electric Neon Jade on OLED Pitch Black)
+   -------------------------------------------------------------------------- */
+[data-tenant="ayush"][data-theme="midnight"] {
+    --accent: #4ade80;              /* Electric neon jade (AAA contrast on #000) */
+    --accent-hover: #86efac;
+    --accent-subtle: rgba(74, 222, 128, 0.16);
+    --accent-border: rgba(74, 222, 128, 0.35);
+    --tenant-badge-bg: rgba(74, 222, 128, 0.16);
+    --tenant-badge-text: #bbf7d0;
+    --tenant-badge-border: rgba(74, 222, 128, 0.35);
+    --chat-user-bg: #15803d;
+    --chat-tool-border: #4ade80;
+}
