@@ -9,6 +9,7 @@ Each tenant binary compiles strictly against the sibling [shared](https://github
 ```text
 example/
 ├── ayush/       # Healthcare Payer tenant (ayush.go, go.mod, ayush.json, logging.json, theme.css, resources/)
+├── kural/       # Healthcare Payer OIDC SSO sample tenant config (kural.json, no custom Go hooks)
 ├── nalam/       # Healthcare Provider tenant (nalam.go, go.mod, nalam.json, logging.json, theme.css, resources/)
 ├── selvam/      # Retail Banking tenant (selvam.go, go.mod, selvam.json, logging.json, theme.css, resources/)
 └── buildt.sh    # Builds one or all tenant hook executables and stages deployment assets

@@ -1,0 +1,21 @@
+{
+    "mnemonic": "kural",
+    "name": "Kural Health Assurance Ltd",
+    "brand_name": "Kural Health",
+    "auth_mode": "oidc",
+    "oidc": {
+        "issuer_url": "http://localhost:8085/default",
+        "internal_issuer_url": "http://oidc-mock:8080/default",
+        "client_id": "valluvapp-kural",
+        "user_id_claim": "sub",
+        "label": "Sign in with Mock OIDC"
+    },
+    "modules": [
+        {
+            "name": "hcpayer"
+        },
+        {
+            "name": "agent"
+        }
+    ]
+}
