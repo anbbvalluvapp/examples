@@ -9,5 +9,15 @@
         {
             "name": "agent"
         }
-    ]
+    ],
+    "selfcare": {
+        "enabled": true,
+        "self_register_enabled": true,
+        "root_module": "hcprovider",
+        "root_entity": "Patient",
+        "match_fields": ["MRN", "DateOfBirth", "Email"],
+        "hidden_entities": ["CareRateSheet"],
+        "chat_enabled": true,
+        "chat_allow_sr_create": true
+    }
 }

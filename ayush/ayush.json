@@ -9,5 +9,15 @@
         {
             "name": "agent"
         }
-    ]
+    ],
+    "selfcare": {
+        "enabled": true,
+        "self_register_enabled": true,
+        "root_module": "hcpayer",
+        "root_entity": "Subscriber",
+        "match_fields": ["MemberNumber", "DateOfBirth", "Email"],
+        "hidden_entities": ["BrokerAgent", "AgentCommission"],
+        "chat_enabled": true,
+        "chat_allow_sr_create": true
+    }
 }

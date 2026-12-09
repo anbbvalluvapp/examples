@@ -73,7 +73,7 @@ When running `./vapp.sh build server` or `./vapp.sh build all` from `<folder>/va
 Use `managetenant` from `<folder>/valluvapp` pointing to the tenant's JSON config:
 
 ```bash
-./vapp.sh <sysid> run managetenant -action add-tenant -mnemonic ayush -name "Ayurarogyaishwaryadam P Ltd" -config ../../example/ayush/ayush.json -meta "{\"Domicile\":\"IN\"}" -firstName Admin -lastName User -email admin@example.com -primaryPhone 9999999999
+./vapp.sh <sysid> run managetenant -action add-tenant -mnemonic ayush -name "Ayurarogyaishwaryadam P Ltd" -config ../example/ayush/ayush.json -meta "{\"Domicile\":\"IN\"}" -firstName Admin -lastName User -email admin@example.com -primaryPhone 9999999999
 ```
 
 For full documentation, see the main [valluvapp README](https://github.com/anbbvalluvapp/valluvapp#readme).

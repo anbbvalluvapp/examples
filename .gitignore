@@ -169,7 +169,6 @@ runtime
 runtime/
 **/runtime
 **/runtime/
-zexec/runtime/
 scratch/
 **/scratch/
 .claude/
@@ -181,10 +180,3 @@ valluvapp
 ddls/
 **/ddls/
 .vscode/settings.json
-
-# Tenant hook deployment artifacts under tenants/deployments/
-tenants/deployments/
-tenants/*/*
-!tenants/*/*/
-!tenants/*/*.*
-tenants/*/*.exe
